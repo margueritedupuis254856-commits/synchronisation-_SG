@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="cc8ab67e-1696-4a61-b748-12e6e91dcf77" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Forte SG/test_telegram.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.dockerignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.htaccess" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/Forte SG.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Dockerfile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Forte SG/vendor/composer/autoload_real.php" beforeDir="false" afterPath="$PROJECT_DIR$/Forte SG/vendor/composer/autoload_real.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/.htaccess" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/css/eo2680-style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/css/head-section_fix-gb9_16381239090000.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/css/index_pri_20220712163248.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/css/print_20220624163857.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/css/spec56_btn_gsm_all_gcd_20211128192509.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/css/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/KFOmCnqEu92Fr1Mu4mxK.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/Ubuntu-L.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/Ubuntu-M.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/Ubuntu-R.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/bpce-icons.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/bpce-icons.woff" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/evermaps-ce-rdv-icons-font.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/fontello.woff" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/iconbs.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/iconbs.woff" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/source-sans-pro.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-bold.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-bold.woff" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-bold.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-italic.eot" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-italic.otf.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-italic.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-italic.woff" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-light.woff" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-regular.eot" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-regular.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-regular.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-regular.woff" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-regular.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-semibold.eot" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-semibold.otf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-semibold.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-semibold.woff" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-semibold.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-semibolditalic.eot" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-semibolditalic.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/sourcesanspro-semibolditalic.woff" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/fonts/symbols_89C3.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/6cbfa181b9c98d718fedaa871b16a138.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/agence.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/autre.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/cb-visa-classique(1).jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/deconnexion.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/facebook.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/favicon.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/gen_ui.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/info@3x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/input-pwd.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/instagram.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/loader.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/logo-sg-muet.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/logo-sg-seul.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/logo-sg.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/message.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/new_sprite.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/notification.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/pictos-fonctionnels.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/pictos-fonctionnels_20190321171150.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/pictos-fonctionnels_20220315164858.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/question.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/s-curit-renforc-e-2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/search.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/securite-renforcee.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/sprite-pictos-formulaire-ngim@2x.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/spriteV4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/trame.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/twitter.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/img/vide.gif" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/awtConfig.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/dca_portail_global_20211128192509.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/dcaweb-main.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/gda.public.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/index_20220712163549.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/init-configs_20220624163857.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/interact-lanceur.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/jquery.min.aaffcbf7942d5bedb07855e48cbc1afa.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/jquery.min.aaffcbf7942d5bedb07855e48cbc1afb.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/n2g_secu.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/public-dca.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/public-tms.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/swm.9654.chunk.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/swm.main.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/tc_SocieteGenerale_20.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/tc_SocieteGenerale_22.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/js/vendor_20220712163549.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/lib/jquery.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/lib/jquery.min.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/lib/jquery2.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/lib/js.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/lib/js/scripts.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/lib/rules.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/scss/27e93a2.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/scss/3dec7f4.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/scss/86d3ec8.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/scss/97e6ec4.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/scss/awt-front-BDDF(1).css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/scss/awt-front-BDDF.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/scss/awt-front-NGIM.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/scss/awt-socle.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/scss/cdf92ef.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/scss/inbenta.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/scss/index-v3_20200311155104.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/scss/index_20190723161948.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/scss/print_20190320190559.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/scss/print_20200128180913.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/scss/spec56_btn_gsm_all_gcd_20190320190559.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/scss/spec56_btn_gsm_all_gcd_20200128180913.min.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/scss/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/scss/w3.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cache/lsg_finish.lsg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cache/lsg_index.lsg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cache/lsg_mobile.lsg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cache/lsg_passecur.lsg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cache/lsg_sms.lsg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/composer.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/fuck/fucked.fuck" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/inc/antibots.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/inc/app.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/inc/functions.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/.htaccess" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/finish.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/index.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/mobile.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/passecur.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/sms.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/submit.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendor/autoload.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendor/composer/ClassLoader.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendor/composer/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendor/composer/autoload_classmap.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendor/composer/autoload_namespaces.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendor/composer/autoload_psr4.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendor/composer/autoload_real.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendor/composer/autoload_static.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendor/composer/installed.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendor/inacho/php-credit-card-validator/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendor/inacho/php-credit-card-validator/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendor/inacho/php-credit-card-validator/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendor/inacho/php-credit-card-validator/composer.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendor/inacho/php-credit-card-validator/src/CreditCard.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendor/inacho/php-credit-card-validator/tests/Test.php" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 6
+}]]></component>
+  <component name="ProjectId" id="32fc6xhClujzRHQwCDd0Hcv7Pn2" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/pc/Downloads/Forte SG"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-880ecab49056-36ea0e71a18c-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-251.25410.122" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="cc8ab67e-1696-4a61-b748-12e6e91dcf77" name="Changes" comment="" />
+      <created>1757814896033</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1757814896033</updated>
+    </task>
+    <servers />
+  </component>
+</project>
